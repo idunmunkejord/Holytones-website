@@ -17,9 +17,8 @@ export function CampaignHeader() {
   );
 }
 
-// Centred in whatever column it sits in. The book is on pre-order until it is published on
-// 24 November 2026; Idun changes the wording to "Kjøp" herself afterwards, so nothing here
-// switches by date. Below desktop width the padding and letter spacing are tighter, so the longer
+// Centred in whatever column it sits in. The label is "Bestill" (changed from "Forhåndsbestill"
+// on Idun's request); nothing here switches by date. Below desktop width the padding and letter spacing are tighter, so the longer
 // label fits on a phone and never pushes a narrow tablet column wider than the screen.
 const buyButtonShape =
   "inline-block border px-6 py-5 text-center text-base font-semibold uppercase tracking-[0.12em] transition-colors hover:bg-transparent lg:px-12 lg:tracking-[0.2em]";
@@ -39,7 +38,7 @@ export function BuyButton({ onDark = false }: { onDark?: boolean }) {
             : `${buyButtonShape} border-loegnen-night bg-loegnen-night text-loegnen-light hover:text-loegnen-night`
         }
       >
-        Forhåndsbestill
+        Bestill
       </OrderLink>
     </div>
   );
@@ -49,7 +48,7 @@ export function BuyButton({ onDark = false }: { onDark?: boolean }) {
 export function PreorderNotice() {
   return (
     <p className="text-center text-base font-semibold text-loegnen-night md:text-lg">
-      Utgis 24. november 2026 – forhåndsbestill nå!
+      Utgis 24. november 2026 – bestill nå!
     </p>
   );
 }

@@ -10,8 +10,8 @@ import { books } from "@/lib/site-config";
 const book = books[0];
 
 export const metadata: Metadata = {
-  title: `Takk for forhåndsbestillingen — ${book.title.toUpperCase()}`,
-  description: `Takk for at du har forhåndsbestilt ${book.title.toUpperCase()}.`,
+  title: `Takk for bestillingen — ${book.title.toUpperCase()}`,
+  description: `Takk for at du har bestilt ${book.title.toUpperCase()}.`,
   robots: { index: false, follow: false },
 };
 
@@ -24,7 +24,7 @@ export default function PreorderThanksPage() {
         <div className="mx-auto max-w-2xl">
           <div className="bg-loegnen-night px-7 py-10 text-center">
             <p className="text-xs font-bold uppercase tracking-[0.25em] text-loegnen-light">
-              Forhåndsbestilling bekreftet
+              Bestilling bekreftet
             </p>
             <h1 className="mt-4 font-serif-display text-5xl leading-none font-bold tracking-wide text-loegnen-light md:text-6xl">
               {book.title.toUpperCase()}
@@ -36,7 +36,7 @@ export default function PreorderThanksPage() {
 
           <div className="space-y-5 border-b-4 border-loegnen-light bg-surface px-7 py-9 text-base leading-relaxed text-foreground md:px-10 md:text-[17px]">
             <p>
-              Tusen takk for at du har forhåndsbestilt {book.title.toUpperCase()} – {book.subtitle}.
+              Tusen takk for at du har bestilt {book.title.toUpperCase()} – {book.subtitle}.
             </p>
             <p className="border-l-4 border-loegnen-light bg-background-alt px-5 py-4 text-loegnen-night">
               Boken utgis <strong>24. november 2026</strong> og sendes så ut fortløpende etter dette.
