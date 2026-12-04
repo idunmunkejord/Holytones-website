@@ -15,6 +15,8 @@ const text = {
     coverHint: "Tap the image to see the whole cover",
     backAlt: "back cover",
     order: "Order",
+    readMore: "Read more",
+    readLess: "Show less",
   },
   no: {
     title: "Bok",
@@ -23,6 +25,8 @@ const text = {
     coverHint: "Trykk på bildet for å se hele omslaget",
     backAlt: "bakside",
     order: "Bestill",
+    readMore: "Les mer",
+    readLess: "Vis mindre",
   },
 };
 
@@ -102,6 +106,22 @@ export default async function BooksPage() {
                       <p key={paragraph}>{paragraph}</p>
                     ))}
                   </div>
+                  {book.more && (
+                    <details className="group mt-4 max-w-xl">
+                      <summary className="inline-flex cursor-pointer list-none items-center gap-2 text-sm font-semibold uppercase tracking-[0.14em] text-accent hover:text-brown-dark [&::-webkit-details-marker]:hidden">
+                        <span className="group-open:hidden">{t.readMore}</span>
+                        <span className="hidden group-open:inline">{t.readLess}</span>
+                        <span aria-hidden className="transition-transform group-open:rotate-180">
+                          ▾
+                        </span>
+                      </summary>
+                      <div className="mt-4 space-y-4 text-base leading-relaxed text-foreground-muted">
+                        {book.more[lang].map((paragraph) => (
+                          <p key={paragraph}>{paragraph}</p>
+                        ))}
+                      </div>
+                    </details>
+                  )}
                   {book.orderUrl && (
                     <OrderLink
                       href={book.orderUrl}

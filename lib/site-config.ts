@@ -160,6 +160,8 @@ export type Book = {
   language: Localized;
   // One string per paragraph. The Norwegian text is from the back cover.
   note: Localized<string[]>;
+  // Optional longer text, folded away under a "Les mer" / "Read more" button below the note.
+  more?: Localized<string[]>;
   status: Localized;
   cover?: string;
   coverBack?: string;
@@ -181,6 +183,20 @@ export const books: Book[] = [
       ],
       no: [
         "I LØGNEN oppdager du hvordan budskapet om tankens kraft har blandet seg inn med kristen tro. Du lærer å skille mellom det som er sant og det som bare ligner sannheten. Og du lærer at du ikke finner det du lengter etter ved å vende blikket innover mot deg selv, men ved å vende det mot Ham som fyller alt i alle.",
+      ],
+    },
+    // Shown under "Les mer": Idun's text from the LØGNEN landing page (the promise, the question of
+    // blame and the back cover). The English is a translation.
+    more: {
+      en: [
+        "You may have heard it: Your thoughts shape reality. The universe responds to the energy you send out. And the power to create the life you want is already within you. It is a tempting promise. But what if it is a LIE – and you have gradually learned to believe more in the power of thought than in God's promises?",
+        "For if your thoughts create your life, is the pain then your own fault? When illness strikes, a marriage breaks down or answers to prayer do not come – did you think wrongly, believe too little, or send out the wrong energy? First you were promised the power to create everything. Then you get the blame when you lose it.",
+        "What if the belief in the law of attraction, and that all the answers are found within you, is not just a harmless tool, but the expression of an older temptation – the wish to become your own God? The same temptation that drove Adam and Eve out of paradise: \"you will be like God\" (Genesis 3:5), this time dressed in motivational language that could have come from a TED talk.",
+      ],
+      no: [
+        "Du har kanskje hørt det: Tankene dine former virkeligheten. Universet svarer på energien du sender ut. Og kraften til å skape livet du ønsker, finnes allerede i deg. Det er et fristende løfte. Men hva om det er LØGN – og du gradvis har lært å tro mer på tankens kraft enn på Guds løfter?",
+        "For dersom tankene dine skaper livet ditt, blir smerten da din egen skyld? Når sykdom rammer, ekteskapet ryker eller bønnesvar uteblir – tenkte du feil, trodde du for lite, eller sendte du ut feil energi? Først ble du lovet makten til å skape alt. Så får du skylden når du mister det.",
+        "Hva om troen på tiltrekningskraften, og på at alle svarene finnes i deg selv, ikke bare er uskyldige redskaper, men uttrykk for en eldre fristelse – ønsket om å bli din egen Gud? Den samme fristelsen som drev Adam og Eva ut av paradis: «dere vil bli som Gud» (1. Mosebok 3,5), denne gangen forkledd i et motivasjonsspråk som kunne ha vært hentet fra en TED talk.",
       ],
     },
     status: { en: "24 November", no: "24. november" },
