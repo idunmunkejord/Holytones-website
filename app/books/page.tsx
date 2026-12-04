@@ -97,10 +97,9 @@ export default async function BooksPage() {
                       {book.subtitle}
                     </p>
                   )}
-                  <p className="mt-1 text-sm text-foreground-muted">
-                    {book.language[lang]} ·{" "}
-                    <span className="uppercase tracking-[0.14em] text-accent">{book.status[lang]}</span>
-                  </p>
+                  {book.language[lang] && (
+                    <p className="mt-1 text-sm text-foreground-muted">{book.language[lang]}</p>
+                  )}
                   <div className="mt-4 max-w-xl space-y-4 text-base leading-relaxed text-foreground-muted">
                     {book.note[lang].map((paragraph) => (
                       <p key={paragraph}>{paragraph}</p>

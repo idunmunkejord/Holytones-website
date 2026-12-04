@@ -44,15 +44,6 @@ export function BuyButton({ onDark = false }: { onDark?: boolean }) {
   );
 }
 
-// Shown once, by the first button on the page.
-export function PreorderNotice() {
-  return (
-    <p className="text-center text-base font-semibold text-loegnen-night md:text-lg">
-      Utgis 24. november 2026 – bestill nå!
-    </p>
-  );
-}
-
 // The back cover's opening paragraph in Idun's edited version, set like the cover itself, with
 // its first question as the title.
 export function BackCoverHook() {

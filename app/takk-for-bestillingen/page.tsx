@@ -39,8 +39,7 @@ export default function PreorderThanksPage() {
               Tusen takk for at du har bestilt {book.title.toUpperCase()} – {book.subtitle}.
             </p>
             <p className="border-l-4 border-loegnen-light bg-background-alt px-5 py-4 text-loegnen-night">
-              Boken utgis <strong>24. november 2026</strong> og sendes så ut fortløpende etter dette.
-              Har du valgt henting, får du beskjed om når du kan hente den.
+              Boken sendes ut fortløpende. Har du valgt henting, får du beskjed om når du kan hente den.
             </p>
             <p>
               Mitt håp er at boken hjelper deg til å se når selvutvikling tar Guds plass, og finne

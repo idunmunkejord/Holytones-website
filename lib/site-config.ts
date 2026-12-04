@@ -162,7 +162,6 @@ export type Book = {
   note: Localized<string[]>;
   // Optional longer text, folded away under a "Les mer" / "Read more" button below the note.
   more?: Localized<string[]>;
-  status: Localized;
   cover?: string;
   coverBack?: string;
   // Simplero checkout page the ORDER button opens.
@@ -175,7 +174,7 @@ export const books: Book[] = [
   {
     title: "Løgnen",
     subtitle: "Når selvutvikling tar Guds plass",
-    language: { en: "In Norwegian · Launch", no: "Lansering" },
+    language: { en: "In Norwegian", no: "" },
     // The "Finn ut hva som er sant" section of the LØGNEN landing page; the English is a translation.
     note: {
       en: [
@@ -199,7 +198,6 @@ export const books: Book[] = [
         "Hva om troen på tiltrekningskraften, og på at alle svarene finnes i deg selv, ikke bare er uskyldige redskaper, men uttrykk for en eldre fristelse – ønsket om å bli din egen Gud? Den samme fristelsen som drev Adam og Eva ut av paradis: «dere vil bli som Gud» (1. Mosebok 3,5), denne gangen forkledd i et motivasjonsspråk som kunne ha vært hentet fra en TED talk.",
       ],
     },
-    status: { en: "24 November", no: "24. november" },
     cover: "/images/loegnen-book.webp",
     orderUrl: "https://www.youmatter.academy/cart/263881-Loegnen",
     prices: [
