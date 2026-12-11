@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { orderButtonClass } from "@/components/CampaignParts";
 import OrderLink from "@/components/OrderLink";
 import ReadMore from "@/components/ReadMore";
@@ -92,13 +91,15 @@ export default function AuthorHero({ lang }: { lang: Lang }) {
     <section className="border-b border-border-soft bg-background-alt px-6 py-14 md:px-10 md:py-20">
       <div className="mx-auto grid max-w-6xl items-start gap-10 md:grid-cols-2 md:gap-14">
         <div className="relative aspect-[1672/941] overflow-hidden border border-border-soft md:mt-10">
-          <Image
-            src="/images/home-hero.webp"
-            alt={t.imageAlt}
-            fill
-            priority
-            sizes="(min-width: 1152px) 548px, (min-width: 768px) 50vw, 100vw"
-            className="object-cover"
+          <video
+            src="/videos/home-hero.mp4"
+            aria-label={t.imageAlt}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            className="absolute inset-0 h-full w-full object-cover"
           />
         </div>
 

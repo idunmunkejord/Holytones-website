@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { orderButtonClass } from "@/components/CampaignParts";
 import ReadMore from "@/components/ReadMore";
@@ -62,13 +61,15 @@ export default async function CoursesPage() {
       <section className="border-b border-border-soft bg-background-alt px-6 pt-14 pb-16 md:px-10 md:pt-20">
         <div className="mx-auto grid max-w-6xl items-start gap-10 md:grid-cols-2 md:gap-14">
           <div className="relative aspect-[3/2] overflow-hidden border border-border-soft md:mt-10">
-            <Image
-              src="/images/courses-sessions.webp"
-              alt={t.imageAlt}
-              fill
-              priority
-              sizes="(min-width: 1152px) 548px, (min-width: 768px) 50vw, 100vw"
-              className="object-cover"
+            <video
+              src="/videos/courses-hero.mp4"
+              aria-label={t.imageAlt}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              className="absolute inset-0 h-full w-full object-cover"
             />
           </div>
 
