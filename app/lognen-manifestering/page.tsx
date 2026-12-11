@@ -97,12 +97,15 @@ export default function LognenManifesteringPage() {
             </p>
           </div>
           <div className="relative order-first aspect-[3/2] overflow-hidden md:order-none">
-            <Image
-              src="/images/tankene-betyr-noe.webp"
-              alt="En kvinne sitter ettertenksom ved et trebord i varmt lys"
-              fill
-              sizes="(min-width: 768px) 50vw, 100vw"
-              className="object-cover"
+            <video
+              src="/videos/lognen-manifestering.mp4"
+              aria-label="En kvinne sitter ettertenksom ved et trebord i varmt lys"
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              className="absolute inset-0 h-full w-full object-cover"
             />
           </div>
         </div>
