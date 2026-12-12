@@ -93,6 +93,7 @@ export default function AuthorHero({ lang }: { lang: Lang }) {
         <div className="relative aspect-[1672/941] overflow-hidden border border-border-soft md:mt-10">
           <video
             src="/videos/home-hero.mp4"
+            poster="/videos/home-hero-poster.webp"
             aria-label={t.imageAlt}
             autoPlay
             muted

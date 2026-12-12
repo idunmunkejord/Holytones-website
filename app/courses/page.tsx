@@ -63,6 +63,7 @@ export default async function CoursesPage() {
           <div className="relative aspect-[3/2] overflow-hidden border border-border-soft md:mt-10">
             <video
               src="/videos/courses-hero.mp4"
+              poster="/videos/courses-hero-poster.webp"
               aria-label={t.imageAlt}
               autoPlay
               muted

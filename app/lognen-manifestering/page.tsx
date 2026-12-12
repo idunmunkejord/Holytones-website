@@ -99,6 +99,7 @@ export default function LognenManifesteringPage() {
           <div className="relative order-first aspect-[3/2] overflow-hidden md:order-none">
             <video
               src="/videos/lognen-manifestering.mp4"
+              poster="/videos/lognen-manifestering-poster.webp"
               aria-label="En kvinne sitter ettertenksom ved et trebord i varmt lys"
               autoPlay
               muted
