@@ -7,7 +7,7 @@ import CookieBanner from "@/components/CookieBanner";
 import MetaPixel from "@/components/MetaPixel";
 import { getLang } from "@/lib/get-lang";
 import { htmlLang } from "@/lib/i18n";
-import { siteConfig } from "@/lib/site-config";
+import { links, siteConfig } from "@/lib/site-config";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -36,6 +36,15 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
+// Tells search engines that the site and the Holytones music profiles belong to the same artist.
+const artistJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  name: siteConfig.name,
+  url: siteConfig.url,
+  sameAs: [links.youtube, links.spotify.split("?")[0], links.appleMusic],
+};
+
 export default async function RootLayout({ children }: LayoutProps<"/">) {
   const lang = await getLang();
   return (
@@ -44,6 +53,10 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       className={`${cormorant.variable} ${inter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(artistJsonLd) }}
+        />
         <div className="grain-overlay" />
         <Navbar lang={lang} />
         <main className="flex-1">{children}</main>

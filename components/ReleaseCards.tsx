@@ -34,24 +34,33 @@ const text = {
 const listenLink =
   "link-underline text-xs uppercase tracking-[0.18em] text-foreground-muted hover:text-accent";
 
-// Lets visitors pick Spotify or Apple Music. Apple Music is left out when it has no match.
+// Lets visitors pick Spotify, Apple Music or YouTube. Each is left out when it has no link.
 function ListenLinks({
   spotify,
   appleMusic,
+  youtube,
   className = "",
 }: {
-  spotify: string;
+  spotify?: string;
   appleMusic?: string;
+  youtube?: string;
   className?: string;
 }) {
   return (
     <div className={`flex shrink-0 gap-4 ${className}`}>
-      <a href={spotify} target="_blank" rel="noopener noreferrer" className={listenLink}>
-        Spotify
-      </a>
+      {spotify && (
+        <a href={spotify} target="_blank" rel="noopener noreferrer" className={listenLink}>
+          Spotify
+        </a>
+      )}
       {appleMusic && (
         <a href={appleMusic} target="_blank" rel="noopener noreferrer" className={listenLink}>
           Apple Music
+        </a>
+      )}
+      {youtube && (
+        <a href={youtube} target="_blank" rel="noopener noreferrer" className={listenLink}>
+          YouTube
         </a>
       )}
     </div>
@@ -104,6 +113,7 @@ export function AlbumCard({ album, lang }: { album: Release; lang: Lang }) {
               <ListenLinks
                 spotify={track.url}
                 appleMusic={track.appleMusicUrl}
+                youtube={track.youtubeUrl}
                 className="w-full pl-10 sm:w-auto sm:pl-0"
               />
             </li>
@@ -157,7 +167,11 @@ export function SingleCard({ single, lang }: { single: Release; lang: Lang }) {
         <h3 className="font-serif-display text-xl text-foreground">{single.title}</h3>
         <p className="mt-1 text-sm text-foreground-muted">{formatReleaseDate(single.releaseDate, lang)}</p>
       </div>
-      <ListenLinks spotify={single.url} appleMusic={single.appleMusicUrl} />
+      <ListenLinks
+        spotify={single.url}
+        appleMusic={single.appleMusicUrl}
+        youtube={single.tracks.length === 1 ? single.tracks[0].youtubeUrl : undefined}
+      />
     </div>
   );
 }
@@ -178,6 +192,7 @@ export function SongRow({ song, index, lang }: { song: ListedSong; index: number
       <ListenLinks
         spotify={song.url}
         appleMusic={song.appleMusicUrl}
+        youtube={song.youtubeUrl}
         className="w-full pl-12 sm:w-auto sm:pl-0"
       />
     </li>

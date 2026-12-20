@@ -21,7 +21,8 @@
           "title": "Letting go",
           "durationMs": 248400,
           "url": "https://open.spotify.com/track/3YaezpSGyQIHfiF55el4yf",
-          "appleMusicUrl": "https://music.apple.com/album/letting-go/6848336683?i=6848336684"
+          "appleMusicUrl": "https://music.apple.com/album/letting-go/6848336683?i=6848336684",
+          "youtubeUrl": "https://www.youtube.com/watch?v=25oyImAGaGg"
         }
       ],
       "appleMusicUrl": "https://music.apple.com/album/letting-go-single/6848336683"
@@ -93,7 +94,8 @@
           "title": "I tausheten",
           "durationMs": 255373,
           "url": "https://open.spotify.com/track/4f7Q0X8fGRgjm9o5VjyvdJ",
-          "appleMusicUrl": "https://music.apple.com/album/i-tausheten/6797482140?i=6797482295"
+          "appleMusicUrl": "https://music.apple.com/album/i-tausheten/6797482140?i=6797482295",
+          "youtubeUrl": "https://www.youtube.com/watch?v=iofITf2jd54"
         }
       ],
       "appleMusicUrl": "https://music.apple.com/album/i-tausheten-single/6797482140"
@@ -309,10 +311,20 @@
           "title": "Slik vil Herren farga dagen din",
           "durationMs": 156559,
           "url": "https://open.spotify.com/track/6AqamOhtGE2ujA5o0n6IFf",
-          "appleMusicUrl": "https://music.apple.com/album/slik-vil-herren-farga-dagen-din/1885796049?i=1885796060"
+          "appleMusicUrl": "https://music.apple.com/album/slik-vil-herren-farga-dagen-din/1885796049?i=1885796060",
+          "youtubeUrl": "https://www.youtube.com/watch?v=w_HpQOfWWxg"
         }
       ],
       "appleMusicUrl": "https://music.apple.com/album/pappas-fotspor-ord-og-toner-fra-et-liv/1885796049"
+    }
+  ],
+  "youtubeOnly": [
+    {
+      "id": "HiS5ANLKcUY",
+      "title": "Du e trofast Far",
+      "releaseDate": "2026-12-19",
+      "durationMs": 153000,
+      "youtubeUrl": "https://www.youtube.com/watch?v=HiS5ANLKcUY"
     }
   ]
 }

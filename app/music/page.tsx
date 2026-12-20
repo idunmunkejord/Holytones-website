@@ -7,6 +7,7 @@ import { getLang } from "@/lib/get-lang";
 import { readMoreLabels } from "@/lib/i18n";
 import { links } from "@/lib/site-config";
 import HeroVideo from "@/components/HeroVideo";
+import YouTubeVideo from "@/components/YouTubeVideo";
 
 const text = {
   en: {
@@ -22,6 +23,11 @@ const text = {
     ],
     spotify: "Open Spotify",
     apple: "Open Apple Music",
+    youtube: "Watch on YouTube",
+    onYoutube: "On YouTube",
+    featuredTitle: "Letting Go",
+    play: "Play video",
+    subscribe: "Subscribe to the channel",
     albums: "Albums",
     singles: "Singles",
     allSongs: "All songs",
@@ -39,6 +45,11 @@ const text = {
     ],
     spotify: "Åpne Spotify",
     apple: "Åpne Apple Music",
+    youtube: "Se på YouTube",
+    onYoutube: "På YouTube",
+    featuredTitle: "Letting Go",
+    play: "Spill av video",
+    subscribe: "Abonner på kanalen",
     albums: "Album",
     singles: "Singler",
     allSongs: "Alle sanger",
@@ -102,6 +113,14 @@ export default async function MusicPage() {
               >
                 {t.apple}
               </a>
+              <a
+                href={links.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="link-underline px-2 py-3 text-xs uppercase tracking-[0.2em] text-foreground-muted hover:text-foreground"
+              >
+                {t.youtube}
+              </a>
             </div>
           </div>
         </div>
@@ -109,6 +128,19 @@ export default async function MusicPage() {
 
       <section className="px-6 py-16 md:px-10">
         <div className="mx-auto max-w-4xl space-y-16">
+          <div>
+            <h2 className="mb-6 font-serif-display text-2xl text-foreground">{t.onYoutube}</h2>
+            <YouTubeVideo id={links.featuredYoutubeVideo} title={t.featuredTitle} playLabel={t.play} />
+            <a
+              href={`${links.youtube}?sub_confirmation=1`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link-underline mt-4 inline-block text-xs uppercase tracking-[0.18em] text-foreground-muted hover:text-accent"
+            >
+              {t.subscribe}
+            </a>
+          </div>
+
           <div>
             <h2 className="mb-6 font-serif-display text-2xl text-foreground">{t.albums}</h2>
             <div className="space-y-5">

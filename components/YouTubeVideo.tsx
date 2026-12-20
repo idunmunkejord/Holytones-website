@@ -1,0 +1,53 @@
+"use client";
+
+import Image from "next/image";
+import { useState } from "react";
+
+// A YouTube video that shows only its thumbnail and a play button until it is clicked. Nothing is
+// loaded from YouTube itself (no player, no cookies) before the visitor chooses to play it, and the
+// player then comes from youtube-nocookie.com.
+export default function YouTubeVideo({
+  id,
+  title,
+  playLabel,
+}: {
+  id: string;
+  title: string;
+  playLabel: string;
+}) {
+  const [playing, setPlaying] = useState(false);
+
+  return (
+    <div className="relative aspect-video overflow-hidden border border-border-soft bg-brown-dark">
+      {playing ? (
+        <iframe
+          src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`}
+          title={title}
+          allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+          allowFullScreen
+          className="absolute inset-0 h-full w-full"
+        />
+      ) : (
+        <button
+          type="button"
+          onClick={() => setPlaying(true)}
+          aria-label={`${playLabel}: ${title}`}
+          className="group absolute inset-0 h-full w-full cursor-pointer"
+        >
+          <Image
+            src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`}
+            alt=""
+            fill
+            unoptimized
+            className="object-cover transition-opacity group-hover:opacity-90"
+          />
+          <span className="absolute top-1/2 left-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-background/90 shadow-lg transition-transform group-hover:scale-110">
+            <svg viewBox="0 0 24 24" aria-hidden="true" className="ml-1 h-7 w-7 fill-accent">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+          </span>
+        </button>
+      )}
+    </div>
+  );
+}
