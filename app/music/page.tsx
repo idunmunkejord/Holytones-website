@@ -28,6 +28,8 @@ const text = {
     featuredTitle: "Letting Go",
     play: "Play video",
     subscribe: "Subscribe to the channel",
+    youtubeIntro: "Watch Holytones music videos on YouTube.",
+    watchLink: "Watch “Letting Go” on YouTube",
     albums: "Albums",
     singles: "Singles",
     allSongs: "All songs",
@@ -50,6 +52,8 @@ const text = {
     featuredTitle: "Letting Go",
     play: "Spill av video",
     subscribe: "Abonner på kanalen",
+    youtubeIntro: "Se musikkvideoer fra Holytones på YouTube.",
+    watchLink: "Se «Letting Go» på YouTube",
     albums: "Album",
     singles: "Singler",
     allSongs: "Alle sanger",
@@ -126,11 +130,17 @@ export default async function MusicPage() {
         </div>
       </section>
 
-      <section className="px-6 py-16 md:px-10">
-        <div className="mx-auto max-w-4xl space-y-16">
+      <section className="border-b border-border-soft px-6 py-16 md:px-10">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-2 md:gap-14">
+          <YouTubeVideo
+            id={links.featuredYoutubeVideo}
+            title={t.featuredTitle}
+            playLabel={t.play}
+            linkLabel={t.watchLink}
+          />
           <div>
-            <h2 className="mb-6 font-serif-display text-2xl text-foreground">{t.onYoutube}</h2>
-            <YouTubeVideo id={links.featuredYoutubeVideo} title={t.featuredTitle} playLabel={t.play} />
+            <h2 className="font-serif-display text-2xl text-foreground">{t.onYoutube}</h2>
+            <p className="mt-3 text-base leading-relaxed text-foreground-muted">{t.youtubeIntro}</p>
             <a
               href={`${links.youtube}?sub_confirmation=1`}
               target="_blank"
@@ -140,7 +150,11 @@ export default async function MusicPage() {
               {t.subscribe}
             </a>
           </div>
+        </div>
+      </section>
 
+      <section className="px-6 py-16 md:px-10">
+        <div className="mx-auto max-w-4xl space-y-16">
           <div>
             <h2 className="mb-6 font-serif-display text-2xl text-foreground">{t.albums}</h2>
             <div className="space-y-5">
