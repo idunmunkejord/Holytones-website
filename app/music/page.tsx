@@ -59,8 +59,8 @@ export default async function MusicPage() {
   return (
     <>
       <section className="border-b border-border-soft bg-background-alt px-6 pt-14 pb-16 md:px-10 md:pt-20">
-        <div className="mx-auto max-w-4xl">
-          <div className="relative mb-10 aspect-[16/9] overflow-hidden border border-border-soft">
+        <div className="mx-auto grid max-w-6xl items-start gap-10 md:grid-cols-2 md:gap-14">
+          <div className="relative aspect-[16/9] overflow-hidden border border-border-soft md:mt-10">
             <video
               src="/videos/music-hero.mp4"
               poster="/videos/music-hero-poster.webp"
@@ -73,38 +73,41 @@ export default async function MusicPage() {
               className="absolute inset-0 h-full w-full object-cover"
             />
           </div>
-          <SectionLabel>{t.title}</SectionLabel>
-          <h1 className="font-serif-display text-3xl leading-tight font-bold text-brown-dark md:text-4xl">
-            {t.heading}
-          </h1>
-          <div className="mt-6 max-w-2xl space-y-5 text-base leading-relaxed text-foreground-muted">
-            <p>{t.intro}</p>
-          </div>
-          <ReadMore
-            className="max-w-2xl space-y-5 text-base leading-relaxed text-foreground-muted"
-            {...readMoreLabels[lang]}
-          >
-            {t.more.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
-          </ReadMore>
-          <div className="mt-8 flex flex-wrap gap-6">
-            <a
-              href={links.spotify}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="border border-accent px-8 py-3 text-xs uppercase tracking-[0.2em] text-accent transition-colors hover:bg-accent hover:text-background"
+
+          <div className="max-w-2xl">
+            <SectionLabel>{t.title}</SectionLabel>
+            <h1 className="font-serif-display text-3xl leading-tight font-bold text-brown-dark md:text-4xl">
+              {t.heading}
+            </h1>
+            <div className="mt-6 max-w-2xl space-y-5 text-base leading-relaxed text-foreground-muted">
+              <p>{t.intro}</p>
+            </div>
+            <ReadMore
+              className="max-w-2xl space-y-5 text-base leading-relaxed text-foreground-muted"
+              {...readMoreLabels[lang]}
             >
-              {t.spotify}
-            </a>
-            <a
-              href={links.appleMusic}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="link-underline px-2 py-3 text-xs uppercase tracking-[0.2em] text-foreground-muted hover:text-foreground"
-            >
-              {t.apple}
-            </a>
+              {t.more.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </ReadMore>
+            <div className="mt-8 flex flex-wrap gap-6">
+              <a
+                href={links.spotify}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border border-accent px-8 py-3 text-xs uppercase tracking-[0.2em] text-accent transition-colors hover:bg-accent hover:text-background"
+              >
+                {t.spotify}
+              </a>
+              <a
+                href={links.appleMusic}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="link-underline px-2 py-3 text-xs uppercase tracking-[0.2em] text-foreground-muted hover:text-foreground"
+              >
+                {t.apple}
+              </a>
+            </div>
           </div>
         </div>
       </section>
