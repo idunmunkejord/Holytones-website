@@ -9,6 +9,24 @@
   },
   "releases": [
     {
+      "id": "1XFT38pzVCmegGc3jTJtc0",
+      "title": "Letting go",
+      "type": "single",
+      "releaseDate": "2026-12-16",
+      "url": "https://open.spotify.com/album/1XFT38pzVCmegGc3jTJtc0",
+      "cover": "https://i.scdn.co/image/ab67616d0000b2733f2fb599e501a3392938cb7f",
+      "tracks": [
+        {
+          "id": "3YaezpSGyQIHfiF55el4yf",
+          "title": "Letting go",
+          "durationMs": 248400,
+          "url": "https://open.spotify.com/track/3YaezpSGyQIHfiF55el4yf",
+          "appleMusicUrl": "https://music.apple.com/album/letting-go/6848336683?i=6848336684"
+        }
+      ],
+      "appleMusicUrl": "https://music.apple.com/album/letting-go-single/6848336683"
+    },
+    {
       "id": "0IPc0Bh8fdfEpmaKYtpCA4",
       "title": "I still believe in miracles",
       "type": "single",
