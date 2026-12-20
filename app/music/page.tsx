@@ -10,6 +10,7 @@ import { links } from "@/lib/site-config";
 const text = {
   en: {
     title: "Music",
+    videoAlt: "An acoustic guitar and an open Bible on the rocks by the sea at sunset",
     heading: "With Jesus at the Centre",
     description: "Listen to original songs by Holytones, written and released across languages.",
     intro:
@@ -26,6 +27,7 @@ const text = {
   },
   no: {
     title: "Musikk",
+    videoAlt: "En akustisk gitar og en åpen bibel på svaberget ved havet i solnedgang",
     heading: "Med Jesus i sentrum",
     description: "Lytt til originale sanger fra Holytones, skrevet og gitt ut på flere språk.",
     intro:
@@ -58,6 +60,19 @@ export default async function MusicPage() {
     <>
       <section className="border-b border-border-soft bg-background-alt px-6 pt-14 pb-16 md:px-10 md:pt-20">
         <div className="mx-auto max-w-4xl">
+          <div className="relative mb-10 aspect-[16/9] overflow-hidden border border-border-soft">
+            <video
+              src="/videos/music-hero.mp4"
+              poster="/videos/music-hero-poster.webp"
+              aria-label={t.videoAlt}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+          </div>
           <SectionLabel>{t.title}</SectionLabel>
           <h1 className="font-serif-display text-3xl leading-tight font-bold text-brown-dark md:text-4xl">
             {t.heading}
