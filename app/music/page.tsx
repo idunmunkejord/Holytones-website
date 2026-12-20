@@ -16,7 +16,7 @@ const text = {
     heading: "With Jesus at the Centre",
     description: "Listen to original songs by Holytones, written and released across languages.",
     intro:
-      "Holytones creates songs rooted in Scripture about faith, love, forgiveness, hope, and who you are in Christ. Some songs are quiet prayers. Others challenge you to place your life in God’s hands. Each one invites you to draw closer to Jesus and let faith shape the choices you make every day, whether that means forgiving someone, showing love, or finding the courage to take the next step with God.",
+      "Holytones creates songs rooted in Scripture about faith, love, forgiveness, hope, and who you are in Christ. Some songs are quiet prayers. Others challenge you to place your life in God’s hands. Each song invites you to draw closer to Jesus and let faith shape the choices you make every day, whether that means forgiving someone, showing love, or finding the courage to take the next step with God.",
     more: [
       "The catalogue also includes songs built around poems and lyrics by the Norwegian poet and songwriter Reidar Munkejord, giving his words a musical voice to inspire a new generation.",
       "The songs on Holytones are released across languages. Find the full catalogue on Spotify and Apple Music.",
@@ -38,7 +38,7 @@ const text = {
     heading: "Med Jesus i sentrum",
     description: "Lytt til originale sanger fra Holytones, skrevet og gitt ut på flere språk.",
     intro:
-      "Holytones lager sanger med røtter i Bibelen, om tro, kjærlighet, tilgivelse, håp og hvem du er i Kristus. Noen sanger er stille bønner. Andre utfordrer deg til å legge livet ditt i Guds hender. Alle inviterer deg til å komme nærmere Jesus og la troen få prege de valgene du tar i hverdagen, enten det handler om å tilgi, vise kjærlighet eller våge å ta neste steg sammen med Gud.",
+      "Holytones lager sanger med røtter i Bibelen, om tro, kjærlighet, tilgivelse, håp og hvem du er i Kristus. Noen sanger er stille bønner. Andre utfordrer deg til å legge livet ditt i Guds hender. Alle sangene inviterer deg til å komme nærmere Jesus og la troen få prege de valgene du tar i hverdagen, enten det handler om å tilgi, vise kjærlighet eller våge å ta neste steg sammen med Gud.",
     more: [
       "I katalogen finner du også sanger basert på dikt og tekster av den norske poeten og sangtekstforfatteren Reidar Munkejord. Gjennom musikken får ordene hans nytt liv og kan inspirere en ny generasjon.",
       "Sangene på Holytones utgis på flere språk. Du finner hele katalogen på Spotify og Apple Music.",

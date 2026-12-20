@@ -239,7 +239,8 @@ export const privacyPolicy: Policy = {
       title: "13. Lenker til eksterne nettsteder",
       paragraphs: [
         "Holytones kan inneholde lenker til eksterne tjenester, blant annet musikkplattformer, sosiale medier, betalingsløsninger og publiseringsplattformer.",
-        "Dette kan for eksempel være Spotify, Substack eller andre nettsteder.",
+        "Dette kan for eksempel være Spotify, YouTube, Substack eller andre nettsteder.",
+        "Musikksiden viser en video fra YouTube. Videoen lastes først inn fra YouTube når du trykker på avspilling. Da mottar YouTube (Google) opplysninger om besøket ditt, og YouTubes egne personvernvilkår gjelder.",
         "Når du følger en lenke til en ekstern tjeneste, gjelder den aktuelle tjenestens egne personvernvilkår for behandlingen den selv er ansvarlig for.",
         "Holytones anbefaler at du gjør deg kjent med personvernerklæringen til eksterne nettsteder du besøker.",
       ],
