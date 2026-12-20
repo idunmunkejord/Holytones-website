@@ -12,6 +12,7 @@ import {
   promiseOpening,
 } from "@/components/CampaignParts";
 import { books, siteConfig } from "@/lib/site-config";
+import HeroVideo from "@/components/HeroVideo";
 
 // Third landing page for the LØGNEN Facebook ads, for readers who know manifestation and the law
 // of attraction without knowing The Secret. Hidden like the others (standalonePaths, noindex).
@@ -97,16 +98,10 @@ export default function LognenManifesteringPage() {
             </p>
           </div>
           <div className="relative order-first aspect-[3/2] overflow-hidden md:order-none">
-            <video
+            <HeroVideo
               src="/videos/lognen-manifestering.mp4"
               poster="/videos/lognen-manifestering-poster.webp"
-              aria-label="En kvinne sitter ettertenksom ved et trebord i varmt lys"
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="auto"
-              className="absolute inset-0 h-full w-full object-cover"
+              label="En kvinne sitter ettertenksom ved et trebord i varmt lys"
             />
           </div>
         </div>

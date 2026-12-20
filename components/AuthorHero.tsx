@@ -4,6 +4,7 @@ import ReadMore from "@/components/ReadMore";
 import SectionLabel from "@/components/SectionLabel";
 import { readMoreLabels, type Lang } from "@/lib/i18n";
 import { books } from "@/lib/site-config";
+import HeroVideo from "@/components/HeroVideo";
 
 // The top of the home page: the opening of the LØGNEN landing page (app/lognen-manifestering),
 // with sections 2–4 of that page under Read More and a button to order the book.
@@ -91,16 +92,10 @@ export default function AuthorHero({ lang }: { lang: Lang }) {
     <section className="border-b border-border-soft bg-background-alt px-6 py-14 md:px-10 md:py-20">
       <div className="mx-auto grid max-w-6xl items-start gap-10 md:grid-cols-2 md:gap-14">
         <div className="relative aspect-[1672/941] overflow-hidden border border-border-soft md:mt-10">
-          <video
+          <HeroVideo
             src="/videos/home-hero.mp4"
             poster="/videos/home-hero-poster.webp"
-            aria-label={t.imageAlt}
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="auto"
-            className="absolute inset-0 h-full w-full object-cover"
+            label={t.imageAlt}
           />
         </div>
 

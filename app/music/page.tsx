@@ -6,6 +6,7 @@ import { albums, allSongs, singles } from "@/lib/music";
 import { getLang } from "@/lib/get-lang";
 import { readMoreLabels } from "@/lib/i18n";
 import { links } from "@/lib/site-config";
+import HeroVideo from "@/components/HeroVideo";
 
 const text = {
   en: {
@@ -61,16 +62,10 @@ export default async function MusicPage() {
       <section className="border-b border-border-soft bg-background-alt px-6 pt-14 pb-16 md:px-10 md:pt-20">
         <div className="mx-auto grid max-w-6xl items-start gap-10 md:grid-cols-2 md:gap-14">
           <div className="relative aspect-[16/9] overflow-hidden border border-border-soft md:mt-10">
-            <video
+            <HeroVideo
               src="/videos/music-hero.mp4"
               poster="/videos/music-hero-poster.webp"
-              aria-label={t.videoAlt}
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="auto"
-              className="absolute inset-0 h-full w-full object-cover"
+              label={t.videoAlt}
             />
           </div>
 

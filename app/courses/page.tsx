@@ -6,6 +6,7 @@ import SectionLabel from "@/components/SectionLabel";
 import { getLang } from "@/lib/get-lang";
 import { readMoreLabels } from "@/lib/i18n";
 import { courses } from "@/lib/site-config";
+import HeroVideo from "@/components/HeroVideo";
 
 const storyClass = "space-y-5 text-base leading-relaxed text-foreground-muted";
 
@@ -61,16 +62,10 @@ export default async function CoursesPage() {
       <section className="border-b border-border-soft bg-background-alt px-6 pt-14 pb-16 md:px-10 md:pt-20">
         <div className="mx-auto grid max-w-6xl items-start gap-10 md:grid-cols-2 md:gap-14">
           <div className="relative aspect-[3/2] overflow-hidden border border-border-soft md:mt-10">
-            <video
+            <HeroVideo
               src="/videos/courses-hero.mp4"
               poster="/videos/courses-hero-poster.webp"
-              aria-label={t.imageAlt}
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="auto"
-              className="absolute inset-0 h-full w-full object-cover"
+              label={t.imageAlt}
             />
           </div>
 
