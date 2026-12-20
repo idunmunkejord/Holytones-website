@@ -34,7 +34,7 @@ const text = {
     label: "Nyhetsbrev",
     heading: "Gi Gud plass i hverdagen",
     body: [
-      "Kanskje har du jobbet hardt med deg selv for å bli tryggere, mestre utfordringer og skape et meningsfullt liv. Likevel er det alltid noe mer å få til, en svakhet å overvinne eller en side ved deg selv du burde forandre. Det som begynte som et ønske om å utvikle deg, har kanskje blitt et slitsomt krav om stadig å forbedre deg.",
+      "Kanskje har du jobbet hardt for å tro på deg selv, mestre utfordringer og skape et meningsfullt liv. Likevel er det alltid noe mer å få til, en svakhet å overvinne eller en side ved deg selv du burde forandre. Det som begynte som et ønske om å utvikle deg, har kanskje blitt et slitsomt krav om stadig å forbedre deg.",
       "Den kristne troen gir deg et annet utgangspunkt. Du trenger ikke å bevise din verdi eller bære ansvaret for alt som skjer. Du er skapt til fellesskap med Gud. Når du blir kjent med ham og oppdager hvem du er i Kristus, kan du finne trygghet som ikke avhenger av hvor godt du presterer.",
       "I nyhetsbrevet fra Holytones får du korte, ærlige refleksjoner forankret i Bibelen, om tro, identitet og tankene du sjelden deler med andre. Tekstene inviterer deg til å gjenkjenne løgnene du har trodd om deg selv, finne hvile i Guds løfter og ta neste steg sammen med ham.",
       "Meld deg på og få den første refleksjonen rett i innboksen. Deretter får du en ny tekst hver onsdag og søndag.",
