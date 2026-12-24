@@ -28,7 +28,8 @@ const text = {
     free: "5–7 minutes with God’s truth about you, twice a week. Completely free. You can unsubscribe at any time.",
     privacy: "Privacy policy",
     cookies: "Cookie settings",
-    imageAlt: "A tablet on a table showing the Weekly Devotional email",
+    image: "/images/heavenpulse.webp",
+    imageAlt: "A tablet on a table showing the Heavenpulse newsletter: God’s Truth in a World Full of Lies",
   },
   no: {
     label: "Himmelpuls",
@@ -46,7 +47,8 @@ const text = {
     free: "5–7 minutter med Guds sannhet om deg to ganger i uken. Helt gratis. Du kan melde deg av når som helst.",
     privacy: "Personvernerklæring",
     cookies: "Informasjonskapsler",
-    imageAlt: "Et nettbrett på et bord som viser e-posten med ukentlig andakt",
+    image: "/images/himmelpuls.webp",
+    imageAlt: "Et nettbrett på et bord som viser nyhetsbrevet Himmelpuls: Guds Sannhet i en Verden Full av Løgner",
   },
 };
 
@@ -118,9 +120,9 @@ export default function DevotionalSignup({ lang }: { lang: Lang }) {
         </div>
       </div>
 
-      <div className="relative order-first aspect-square w-full overflow-hidden border border-border-soft md:order-none md:mt-10">
+      <div className="relative order-first aspect-[3/4] w-full overflow-hidden border border-border-soft md:order-none md:mt-10">
         <Image
-          src="/images/weekly-devotional.webp"
+          src={t.image}
           alt={t.imageAlt}
           fill
           sizes="(min-width: 768px) 384px, 100vw"
