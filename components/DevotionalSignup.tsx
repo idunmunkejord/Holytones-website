@@ -14,7 +14,7 @@ import { links } from "@/lib/site-config";
 const text = {
   en: {
     label: "Heavenpulse",
-    heading: "Make Room for God in Everyday Life",
+    heading: "God’s Truth in a World Full of Lies",
     body: [
       "Perhaps you have worked hard on yourself to become more confident, overcome challenges and build a meaningful life. Yet there is always something more to achieve, a weakness to overcome or a side of yourself you feel you should change. What began as a desire to grow may have become an exhausting demand to keep improving.",
       "The Christian faith gives you a different starting point. You do not have to prove your worth or carry the responsibility for everything that happens. You were created for fellowship with God. As you get to know Him and discover who you are in Christ, you can find a security that does not depend on how well you perform.",
@@ -32,7 +32,7 @@ const text = {
   },
   no: {
     label: "Himmelpuls",
-    heading: "Gi Gud plass i hverdagen",
+    heading: "Guds sannhet i en verden full av løgner",
     body: [
       "Kanskje har du jobbet hardt for å tro på deg selv, mestre utfordringer og skape et meningsfullt liv. Likevel er det alltid noe mer å få til, en svakhet å overvinne eller en side ved deg selv du burde forandre. Det som begynte som et ønske om å utvikle deg, har kanskje blitt et slitsomt krav om stadig å forbedre deg.",
       "Den kristne troen gir deg et annet utgangspunkt. Du trenger ikke å bevise din verdi eller bære ansvaret for alt som skjer. Du er skapt til fellesskap med Gud. Når du blir kjent med ham og oppdager hvem du er i Kristus, kan du finne trygghet som ikke avhenger av hvor godt du presterer.",
