@@ -21,7 +21,7 @@ const text = {
       "In the Holytones newsletter you receive short, honest reflections rooted in the Bible, about faith, identity and the thoughts you rarely share with others. They invite you to recognise the lies you have believed about yourself, find rest in God’s promises and take the next step with Him.",
       "Sign up and get the first reflection straight to your inbox. After that, you will receive a new one every Wednesday and Sunday.",
     ],
-    boxHeading: "Weekly Devotional",
+    boxHeading: "Get Heavenpulse by Email",
     button: "Send Devotionals",
     soon: "Subscriptions open soon.",
     failed: "The signup form could not be opened. Please try again in a moment.",
@@ -39,7 +39,7 @@ const text = {
       "I nyhetsbrevet fra Holytones får du korte, ærlige refleksjoner forankret i Bibelen, om tro, identitet og tankene du sjelden deler med andre. Tekstene inviterer deg til å gjenkjenne løgnene du har trodd om deg selv, finne hvile i Guds løfter og ta neste steg sammen med ham.",
       "Meld deg på og få den første refleksjonen rett i innboksen. Deretter får du en ny tekst hver onsdag og søndag.",
     ],
-    boxHeading: "Ukentlig andakt",
+    boxHeading: "Få Himmelpuls på e\u2011post",
     button: "Send andakter",
     soon: "Påmeldingen åpner snart.",
     failed: "Påmeldingsskjemaet kunne ikke åpnes. Prøv igjen om litt.",
@@ -71,7 +71,7 @@ export default function DevotionalSignup({ lang }: { lang: Lang }) {
         </div>
 
         <div className="mt-9 max-w-[24rem] border border-border-soft border-t-2 border-t-accent-gold/70 bg-surface px-6 py-9 text-center sm:px-10 sm:py-10">
-          <h3 className="font-serif-display text-[1.75rem] leading-tight text-foreground sm:text-[2rem]">
+          <h3 className="text-balance font-serif-display text-[1.75rem] leading-tight text-foreground sm:text-[2rem]">
             {t.boxHeading}
           </h3>
 
