@@ -13,7 +13,7 @@ import { links } from "@/lib/site-config";
 
 const text = {
   en: {
-    label: "Newsletter",
+    label: "Heavenpulse",
     heading: "Make Room for God in Everyday Life",
     body: [
       "Perhaps you have worked hard on yourself to become more confident, overcome challenges and build a meaningful life. Yet there is always something more to achieve, a weakness to overcome or a side of yourself you feel you should change. What began as a desire to grow may have become an exhausting demand to keep improving.",
@@ -31,7 +31,7 @@ const text = {
     imageAlt: "A tablet on a table showing the Weekly Devotional email",
   },
   no: {
-    label: "Nyhetsbrev",
+    label: "Himmelpuls",
     heading: "Gi Gud plass i hverdagen",
     body: [
       "Kanskje har du jobbet hardt for å tro på deg selv, mestre utfordringer og skape et meningsfullt liv. Likevel er det alltid noe mer å få til, en svakhet å overvinne eller en side ved deg selv du burde forandre. Det som begynte som et ønske om å utvikle deg, har kanskje blitt et slitsomt krav om stadig å forbedre deg.",
