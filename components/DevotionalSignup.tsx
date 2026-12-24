@@ -32,7 +32,7 @@ const text = {
   },
   no: {
     label: "Himmelpuls",
-    heading: "Guds sannhet i en verden full av løgner",
+    heading: "Guds Sannhet i en Verden Full av Løgner",
     body: [
       "Kanskje har du jobbet hardt for å tro på deg selv, mestre utfordringer og skape et meningsfullt liv. Likevel er det alltid noe mer å få til, en svakhet å overvinne eller en side ved deg selv du burde forandre. Det som begynte som et ønske om å utvikle deg, har kanskje blitt et slitsomt krav om stadig å forbedre deg.",
       "Den kristne troen gir deg et annet utgangspunkt. Du trenger ikke å bevise din verdi eller bære ansvaret for alt som skjer. Du er skapt til fellesskap med Gud. Når du blir kjent med ham og oppdager hvem du er i Kristus, kan du finne trygghet som ikke avhenger av hvor godt du presterer.",
